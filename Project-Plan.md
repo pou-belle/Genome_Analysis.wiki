@@ -1,7 +1,7 @@
 # Abstract
 Marine areas are well known for having low dissolved oxygen concentrations. Having this situation, it is possible for deleterious effects on ecology and economics to exist.
 One of the largest of these coastal dead zones occurs on the continental shelf of the northern Gulf of Mexico (nGOM),
-which results from eutrophication-enhanced bacte- rioplankton respiration and strong seasonal stratification. The main search of this paer is the suggested  roles for these organisms in the breakdown of com- plex organic matter.
+which results from eutrophication-enhanced bacterioplankton respiration and strong seasonal stratification. The main search of this paper is the suggested roles for these organisms in the breakdown of complex organic matter.
 
 
 # Analysis and Software
@@ -37,7 +37,7 @@ _*  Analysis of expression data of chose gene groups (i.e: respiratory genes, ge
 _*  Comparisons across bins (pathways, expression certain genes groups, etc)._
 _* Comparative genomics of bins_
 _* Ortholog gene clustering of bins will be based on: _
-_The software that is about to be used in the Extra Analysis will be soon announced._
+_The software and the running time that are about to be used in the Extra Analysis Part will be soon updated._
 
 # Data Handling 
 DNA and RNA were sequenced separately, six samples per lane, with Illumina HiSeq 2000 chemistry to generate 100 bp, paired-end reads (180 bp insert size) at the Argonne National Laboratory Next Generation Sequencing Facility. The data are available at the NCBI SRA repository under the BioSample accession numbers SAMN05791315 to SAMN05791320 (DNA) and SAMN05791321 to SAMN05791326 (RNA). DNA sequencing resulted in a total of 416,924,120 reads that were quality trimmed to 413,094,662 reads after adaptors were removed using Scythe (https://github .com/vsbuffalo/scythe), and low-quality reads (Q   30) were trimmed with Sickle (https://github.com/ najoshi/sickle)
