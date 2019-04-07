@@ -4,6 +4,8 @@ TIMELINE
 ***
          
 * **4/04 **  Familiarize  with the working environment. 
- (ssh, FastQC for DNA and RNA)
+ (ssh, FastQC for DNA and RNA,started DNA Assembly)
+
+**7/04** DNA Assembly
 
  
