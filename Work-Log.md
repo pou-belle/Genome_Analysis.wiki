@@ -1,11 +1,15 @@
 
-TIMELINE
-
-***
+# TIMELINE
          
-* **4/04 **  Familiarize  with the working environment. 
- (ssh, FastQC for DNA and RNA,started DNA Assembly)
+*** 4/04  **
 
-**7/04** DNA Assembly
+* Familiarize  with the working environment. 
+* ssh, FastQC for DNA and RNA,started DNA Assembly
+
+*** 7/04 **
+* DNA assembly using two scripts for Megahit 
+
+
+
 
  
