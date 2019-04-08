@@ -18,7 +18,9 @@
 * ● Ortholog gene clustering of bins
 
 
-
+### Reads Quality Control- FastQC
+### Reads Preprocessing-Trimmomatic
+###  DNA Assembly-Megahit 
 
 
 
