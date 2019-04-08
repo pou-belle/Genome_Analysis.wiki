@@ -2,12 +2,14 @@
 # TIMELINE
          
 *** 4/04  **
-
 * Familiarize  with the working environment. 
 * ssh, FastQC for DNA and RNA,started DNA Assembly
 
 *** 7/04 **
 * DNA assembly using two scripts for Megahit 
+
+*** 8/04 **
+* DNA Assembly,timeout, rerun 
 
 
 
