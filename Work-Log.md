@@ -15,7 +15,7 @@ Results of the DNA Assembly
 
 11/04 
 Evaluating Asselbmy using QUAST 
-
+https://buildmedia.readthedocs.org/media/pdf/denbi-metagenomics-workshop/latest/denbi-metagenomics-workshop.pdf
 
 
 
