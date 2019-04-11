@@ -10,6 +10,11 @@
 
 *** 8/04 **
 * DNA Assembly,timeout, rerun 
+ 9/04 
+Results of the DNA Assembly 
+
+11/04 
+Evaluating Asselbmy using QUAST 
 
 
 
