@@ -55,5 +55,10 @@ It requires time to run so I created a script, I sbatch it and waited to run for
 5. Binning Evaluation - CheckM
 > CheckM provides a set of tools for assessing the quality of genomes recovered from isolates, single cells, or metagenomes. It provides robust estimates of genome completeness and contamination by using collocated sets of genes that are ubiquitous and single-copy within a phylogenetic lineage.
 
+checkm lineage_wf -t 8 -x fa   ~/Genome_Analysis/results/metabat/metabat2  ~/Genome_Analysis/results/checkM/checkM2
+
+
+
+
 6. Functional Annotation - Proka 
 Prokka : >  Prokka is a software tool for the rapid annotation of prokaryotic genomes
