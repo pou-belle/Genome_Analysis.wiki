@@ -52,4 +52,5 @@ It requires time to run so I created a script, I sbatch it and waited to run for
 **MetaQUAST  **: `MetaQUAST evaluates and compares metagenome assemblies based on alignments to close references.`
 **command** : metaquast.py  ~/results/megahit_results1/final.contigs.fa  -1 ~/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz  -2 ~/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz  
   
-
+5. Functional Annotation - Proka 
+Prokka : >  Prokka is a software tool for the rapid annotation of prokaryotic genomes
