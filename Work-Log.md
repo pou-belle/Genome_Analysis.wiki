@@ -14,8 +14,14 @@
 Results of the DNA Assembly 
 
 11/04 
-Evaluating Asselbmy using QUAST 
+Evaluating Asselbmy using MetaQUAST 
 https://buildmedia.readthedocs.org/media/pdf/denbi-metagenomics-workshop/latest/denbi-metagenomics-workshop.pdf
+Binning 
+MetaBat
+
+24/04 
+Metaquast make to work 
+Starting Annotation using Prokka
 
 
 
