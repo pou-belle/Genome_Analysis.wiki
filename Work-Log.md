@@ -21,6 +21,7 @@ MetaBat
 
 24/04 
 Metaquast make to work 
+CheckM for bins
 Starting Annotation using Prokka
 
 
