@@ -52,5 +52,8 @@ It requires time to run so I created a script, I sbatch it and waited to run for
 **MetaQUAST  **: `MetaQUAST evaluates and compares metagenome assemblies based on alignments to close references.`
 **command** : metaquast.py  ~/results/megahit_results1/final.contigs.fa  -1 ~/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz  -2 ~/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz  
   
-5. Functional Annotation - Proka 
+5. Binning Evaluation - CheckM
+> CheckM provides a set of tools for assessing the quality of genomes recovered from isolates, single cells, or metagenomes. It provides robust estimates of genome completeness and contamination by using collocated sets of genes that are ubiquitous and single-copy within a phylogenetic lineage.
+
+6. Functional Annotation - Proka 
 Prokka : >  Prokka is a software tool for the rapid annotation of prokaryotic genomes
