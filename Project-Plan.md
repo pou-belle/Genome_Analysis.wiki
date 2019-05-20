@@ -43,14 +43,14 @@ _The software and the running time that are about to be used in the Extra Analys
 DNA and RNA were sequenced separately, six samples per lane, with Illumina HiSeq 2000 chemistry to generate 100 bp, paired-end reads (180 bp insert size) at the Argonne National Laboratory Next Generation Sequencing Facility. The data are available at the NCBI SRA repository under the BioSample accession numbers SAMN05791315 to SAMN05791320 (DNA) and SAMN05791321 to SAMN05791326 (RNA). DNA sequencing resulted in a total of 416,924,120 reads that were quality trimmed to 413,094,662 reads after adaptors were removed using Scythe (https://github .com/vsbuffalo/scythe), and low-quality reads (Q   30) were trimmed with Sickle (https://github.com/ najoshi/sickle)
 
 # Timeline 
-The timeline that I will follow in order to complete this experiment will be based on the provided one, but faster. 
+* 4/04 -> Project Planning, Quality Control, starting DNA Assembly 
+* 7/04-9/04  -> DNA Assembly
+* 11/04-23/04  -> Evaluation of Assembly, Binning 
+* 24/04-1/05  -> CheckM 
+* 2/05-19/05  -> Annotation 
+* 20/05  ->  Phylogenetic Placement, Mapping 
 
-* **29/03-4/04** Project Planning 
-* **5/04- 12/04** Assembly 
-* **13/04-24/04** Binning 
-* **25/04- 2/05** Bin Assesment + annotation 
-* **3/05- 7/05** RNA Mapping 
-* **8/05-13/05** Phylogeny
+
 
 # Project Organization 
 This part will be updated as soon as I start working on the project.
