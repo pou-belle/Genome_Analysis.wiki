@@ -1,0 +1,1 @@
+It is known that it is not recommended to use raw data directly to analysis. That's because the quality might not be the best possible and that might lead to errors for the interpretation of the results. 
