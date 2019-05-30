@@ -2,10 +2,12 @@
 # Background
 It is well known that some marine areas have low dissolved oxygen concentrations that are called dead zones. This phenomenon can have serious effects on the economy and ecology. For that reason, this paper examines samples from bacterioplakton taken by different environmental conditions. 
 The results found that all groups have high active metabolism and they found also genes that are responsible for aerobic respiration. 
-In our scientific approach,  we used samples from different environments, an oxic and a hypoxic one. Our dataset was quite smaller than the original, for that reason, different results may accur.   
+In our scientific approach,  we used samples from different environments, an oxic and a hypoxic one. Our dataset was quite smaller than the original, for that reason, different results may occur.   
+
+
+# Preprocess 
 
 In order to start our study, the data needed to be preprocessed using FastQc and Trimmomatic. 
-# Preprocess 
 ### Reads Quality Control
 
 It is known that it is not recommended to use raw data directly to analysis. That's because the quality might not be the best possible and that might lead to errors for the interpretation of the results. 
@@ -84,3 +86,8 @@ Since our data were extracted directly from the environment, it is not clear wit
 # Reads Counting 
 
 Last but not least, in order to find some results, we want to know the number of reads that map to different reads. To do that, we used Htseq, which is a Python package. 
+
+
+
+References 
+The quoted parts were taken by the Lab notes provided by course Genome AnalysiS 2019, UU.
