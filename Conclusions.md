@@ -16,32 +16,8 @@ Comparing the lists of bacteria found, the main conclusion is that we found more
 
 The proteins that were found in our research can be found in the diagrams below. It is important to note that, the proteins' diagrams were created using the proteins found that have a two-digit and three-digit number of reads in the htseq output files.
 
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_donut.png"  align="center" height="500" width="500"></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq2%20donut.png"  align="center" height="500" width="300"></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_donut.png"  align="center" height="400" width="400"></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq2%20donut.png"  align="center" height="400" width="400"></a>
 
-<html>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-</html>
 Most of the proteins expressed are hypothetical proteins and the rest of them are responsible for deoxygenation and hypoxia.
 This conclusion is right since the original paper is about the same phenomenon. 
