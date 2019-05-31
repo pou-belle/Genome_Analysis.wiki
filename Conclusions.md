@@ -1,22 +1,20 @@
 # Conclusions
-In my study I found these bacteria: 
-* Actinomycetales
-* Archaea
-* **Euryarchaeota** 
-* Gammaproteobacteria
-* Planctomycetaceae  
-* Actinobacteria
-* Bacteria   
-* Actinomycetales
-* Chromatiales
+Comparing the lists of bacteria found, the main conclusion is that we found more, but this is normal since our analysis was not that specific and our datasets were different. 
 
-The paper has these bacteria found: 
-* **Euryarchaeota**
-* Marinimicrobia
-* Perigrinibacteria
-* Parcubacteria
+| Bacteria Found      | Bacteria Paper    |
+|---------------------|-------------------|
+|                     |                   |
+| Actinomycetales     | **Euryarchaeota** |
+| Archaea             | Marinimicrobia    |
+| Gammaproteobacteria | Perigrinibacteria |
+| Planctomycetaceae   | Parcubacteria     |
+| Actinobacteria      |                   |
+| Actinomycetales     |                   |
+| Chromatiales        |                   |
+|**Euryarchaeota**    |                   |
 
-The results are okey to be different since, our data-set was smaller than the original one. 
+
+ 
 
 The proteins we found in the research are : 
 
