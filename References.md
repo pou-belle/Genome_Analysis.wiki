@@ -1,0 +1,1 @@
+This wiki is based on the Lab Manual of the course Genome Analysis 2019, Uppsala University 
