@@ -18,7 +18,7 @@ Comparing the lists of bacteria found, the main conclusion is that we found more
 
 The proteins we found in the research are : 
 
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_donut.png" align="left" height="400" width="400"></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_donut.png" align="center" height="400" width="400"></a>
 
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_diagram.png" align="right" height="400" width="400"></a>
 
