@@ -31,16 +31,7 @@ This tool, according to the lab manual, is the ideal one for our study. It perfo
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 <br>
 </html>
 
@@ -70,26 +61,8 @@ Metaquast compares our assembly  to a reference genome.
 
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/metquastfirsttt.png" align="right" height="400" width="400"></a>
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/alignmetaquast.png" align="left" height="400" width="400"></a>
-<html>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-</html>
-In the diagrams above, the right diagram is the GC content is at 60% implying the existance of actinobacteria. The left diagram shows the best coverage value among all assembles. The diagram has this form because , we donot have a lot of contigs.
+
+In the diagrams above, the right diagram is the GC content is at 60% implying the existence of actinobacteria. The left diagram shows the best coverage value among all assembles. The diagram has this form because we do not have a lot of contigs.
 Here are some statistics of the first metaquast report: 
 
 | Genome statistics  | final.contigs |
@@ -118,7 +91,6 @@ These statistics are responsible for the form of our diagrams.
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="500" width="600"  ></a>
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="500" width="600"  ></a> 
 <html>
-
 <br>
 <br>
 <br><br<br>
@@ -165,14 +137,30 @@ The trees following were visualized using an online tool, iTOL.It has almost 300
 
 Last but not least, in order to find some results, we want to know the number of reads that map to different reads. To do that, we used Htseq, which is a Python package. 
 
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq_assignment1.png" align="left" height="200" width="200"  ></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq%20multi.png
-" align="left" height="200" width="200"  ></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq_assignment1.png" align="left" height="300" width="300"  ></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq%20multi.png" align="left" height="300" width="300"  ></a>
+<html>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br><br>
+<br>
+<br><br>
+<br>
+<br><br>
+<br>
+<br>
+</html>
 
 
-
-References 
+# References 
 The quoted parts were taken by the Lab notes provided by course Genome AnalysiS 2019, UU.
-***
 
 ***
