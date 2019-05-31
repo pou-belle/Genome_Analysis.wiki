@@ -1,7 +1,7 @@
 # Abstract
-Marine areas are well known for having low dissolved oxygen concentrations. Having this situation, it is possible for deleterious effects on ecology and economics to exist.
-One of the largest of these coastal dead zones occurs on the continental shelf of the northern Gulf of Mexico (nGOM),
-which results from eutrophication-enhanced bacterioplankton respiration and strong seasonal stratification. The main search of this paper is the suggested roles for these organisms in the breakdown of complex organic matter.
+> Marine areas are well known for having low dissolved oxygen concentrations. Having this situation, it is possible for deleterious effects on ecology and economics to exist.
+> One of the largest of these coastal dead zones occurs on the continental shelf of the northern Gulf of Mexico (nGOM),
+> which results from eutrophication-enhanced bacterioplankton respiration and strong seasonal stratification. The main search of this paper is the suggested roles for these organisms in the breakdown of complex organic matter.
 
 
 # Analysis and Software
