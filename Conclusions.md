@@ -14,17 +14,17 @@ Comparing the lists of bacteria found, the main conclusion is that we found more
 |**Euryarchaeota**    |                   |
 
 
-The proteins that were found in our research can be found in the diagrams below, in the images next to the diagrams the number of reads found and the genes is presented. It is important to note that, the proteins' diagrams were created using the proteins found that have a two-digit and three-digit number of reads.
+The proteins that were found in our research can be found in the diagrams below. It is important to note that, the proteins' diagrams were created using the proteins found that have a two-digit and three-digit number of reads in the htseq output files.
 
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_donut.png"  height="300" width="300"></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_diagram.png"  height="300" width="300"></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq1_donut.png"  align="right" height="500" width="500"></a>
+
 <html>
 <br><br>
 <br><br>
 
 </html>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq2%20donut.png" height="300" width="300"></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq2_diagram.png" height="300" width="300"></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq2%20donut.png"  align="left" height="500" width="300"></a>
+
 
 
 Most of the proteins expressed are hypothetical proteins and the rest of them are responsible for deoxygenation and hypoxia.
