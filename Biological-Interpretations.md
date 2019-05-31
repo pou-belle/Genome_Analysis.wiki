@@ -79,7 +79,12 @@ These statistics are responsible for the form of our diagrams.
 
 > Binning is the process of classifying those contigs into different organisms to reconstruct genomes. For this step, we used Metabat. This bioinformatics tool integrates empirical probabilistic distances of genome abundance and tetranucleotide frequency. 
 >  So as to verify if each bin is only by one genome, or to check if we have one genome per bin or if it is still a mix, we have to evaluate the bins. In order to achieve that, we used CheckM. > CheckM is a tool where it calculates the estimated completeness, contamination and it gives a taxonomic ID. 
+<html>
+<br>
+<br>
+<br><br<br>
 
+</html>
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="500" width="600"  ></a>
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="500" width="600"  ></a> 
 <html>
