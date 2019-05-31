@@ -89,8 +89,8 @@ These statistics are responsible for the form of our diagrams.
 <br>
 <br>
 </html>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="500" width="600"  ></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="500" width="600"  ></a> 
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="700" width="900"  ></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/ckecM1.png" align="center" height="700" width="900"  ></a> 
 <html>
 <br>
 <br>
