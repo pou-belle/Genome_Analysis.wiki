@@ -10,7 +10,7 @@ In order to start our study, the data needed to be preprocessed using FastQc and
 ### Reads Quality Control
 It is known that it is not recommended to use raw data directly to analysis. That's because the quality might not be the best possible and that might lead to errors for the interpretation of the results. 
 For that reason, to our experiment, we used FastQC tool. 
-This tool, according to the lab manual, is the ideal one for our study. It performs a simple analysis,>  providing an output where the user can be informed if the data are well-structured. 
+This tool, according to the lab manual, is the ideal one for our study. It performs a simple analysis, >  providing an output where the user can be informed if the data are well-structured. 
 >   
 > The  general structure of FastQC file is as follows: 
  > 	The first line starts  with  a '@' character and is followed by a sequence identifier and an optional description 
@@ -33,20 +33,22 @@ This tool, according to the lab manual, is the ideal one for our study. It perfo
 ### Reads Preprocessing
 
 An important step in our study, since we are working with short-reads, is removing the low-quality samples since they are not important to our research.
-The tool used for our analysis is Trimmomatic. > Trimmomatic is a command tool where is a fast, multithreaded command line tool that can be used to trim and crop Illumina (FASTQ) data as well as to remove adapters. These adapters can pose a real problem depending on the library preparation and downstream application.  
+The tool used for our analysis is Trimmomatic.
+ > Trimmomatic is a command tool where is a fast, multithreaded command line tool that can be used to trim and crop Illumina (FASTQ) data as well as to remove adapters. These adapters can pose a real problem depending on the library preparation and downstream application.  
 
 
-*  What do the LEADING, TRAILING and SLIDINGWINDOW options do? 
+*  What do the LEADING, TRAILING and SLIDING WINDOW options do? 
 According to documentation: 
 
-1.  SLIDINGWINDOW: Perform a sliding window trimming, cutting once the average quality within the window falls below. threshold.
-1. LEADING: Cut bases off the start of a read, if below a threshold quality	
-1. TRAILING: Cut bases off the end of a read, if below a threshold quality
+> 1.  SLIDING WINDOW: Perform a sliding window trimming, cutting once the average quality within the window falls below. threshold.
+> 1. LEADING: Cut bases off the start of a read, if below a threshold quality	
+> 1. TRAILING: Cut bases off the end of a read, if below a threshold quality
 
 
 #  Metagenome Assembly 
 
-There is multiple software for the metagenome assembly. In our research, we used Megahit. 
+There is multiple software for the metagenome assembly. In our research, we used Megahit.
+ 
 > Megahit is designed for large and complex metagenomics reads.
 It is important to check if our assembly is good. In order to achieve that, we used Metaquast. 
 Metaquast compares our assembly  to a reference genome.  
@@ -100,7 +102,7 @@ In some bins the contamination percentage is above 100%, implying that the bin i
 
 #  Annotation 
 
- > Annotation is the process where it predicts what genetic elements can be encoded. For this process, we use Prokka. This tool predicts and identifies genetic elements encoded in the genome.  > For this process, we used Prokka. Prokka is a tool where it predicts and identifies genetic elements encoded in the genome. The results following are random samples from our research found in the output of the files. We can be informed about the type of organisms, the number of contigs, bases, genes, etc about the organism.
+ > Annotation is the process where it predicts what genetic elements can be encoded. For this process, we use Prokka. This tool predicts and identifies genetic elements encoded in the genome. For this process, we used Prokka. Prokka is a tool where it predicts and identifies genetic elements encoded in the genome. The results following are random samples from our research found in the output of the files. We can be informed about the type of organisms, the number of contigs, bases, genes, etc about the organism.
 
  
 | organism Genus species strain | organism Genus species strain | Genus species strain |
@@ -115,7 +117,8 @@ In some bins the contamination percentage is above 100%, implying that the bin i
 
 # Phylogenetic Placement of Bins
 
-Since our data were extracted directly from the environment, it is not clear with which organisms are we working with. For that reason, we have to construct the phylogenetic tree. >  Phylophan reconstructs highly accurate and resolved phylogenetic trees based on whole-genome sequence information.
+Since our data were extracted directly from the environment, it is not clear with which organisms are we working with. For that reason, we have to construct the phylogenetic tree.
+ > Phylophan reconstructs highly accurate and resolved phylogenetic trees based on whole-genome sequence information.
 The trees following were visualized using an online tool, iTOL.It has almost 3000+ nodes. Below the trees, there is a table where some samples of our research were taken and be compared with the next nodes of the trees. 
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/phylophlan1_tree.png" align="center" height="500" width="600"  ></a>
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/phylophan2.png" align="center" height="500" width="600"  ></a>
