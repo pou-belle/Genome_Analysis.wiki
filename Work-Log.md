@@ -29,6 +29,10 @@
  **2/05** 
 * Annotation using Prokka
 
+** 15/05**
+* Checking previous work
+
+
 **20/05**
 * BWA
 * Phylophlan
