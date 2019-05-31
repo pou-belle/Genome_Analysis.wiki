@@ -158,7 +158,4 @@ Last but not least, in order to find some results, we want to know the number of
 <br>
 </html>
 
-# References 
-The quoted parts were taken by the Lab notes provided by course Genome AnalysiS 2019, UU.
 
-***
