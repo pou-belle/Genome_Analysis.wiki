@@ -25,16 +25,8 @@ This tool, according to the lab manual, is the ideal one for our study. It perfo
 > Most of the times the Quality Scores are often represented as ASCII Characters.
 
 * The images below show the before and after the trimming process of the RNA samples.
- <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/before.png" align="left" height="400" width="400" ></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/after.png" align="right" height="400" width="400"></a>
-<html>
-<br>
-<br>
-<br>
-
-<br>
-</html>
-
+ <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/before.png" align="center" height="400" width="400" ></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/after.png" align="center" height="400" width="400"></a>
 
 ***
 
