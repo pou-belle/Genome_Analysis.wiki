@@ -1,17 +1,17 @@
 # Conclusions
 In my study I found these bacteria: 
-* o__Actinomycetales
-*  k__Archaea
-* p__Euryarchaeota 
-* c__Gammaproteobacteria
-* f__Planctomycetaceae  
-* c__Actinobacteria
-*  k__Bacteria   
-* o__Actinomycetales
-* o__Chromatiales
+* Actinomycetales
+* Archaea
+* **Euryarchaeota** 
+* Gammaproteobacteria
+* Planctomycetaceae  
+* Actinobacteria
+* Bacteria   
+* Actinomycetales
+* Chromatiales
 
 The paper has these bacteria found: 
-* Euryarchaeota
+* **Euryarchaeota**
 * Marinimicrobia
 * Perigrinibacteria
 * Parcubacteria
