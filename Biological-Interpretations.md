@@ -117,8 +117,8 @@ In some bins the contamination percentage is above 100%, implying that the bin i
 
 Since our data were extracted directly from the environment, it is not clear with which organisms are we working with. For that reason, we have to construct the phylogenetic tree. >  Phylophan reconstructs highly accurate and resolved phylogenetic trees based on whole-genome sequence information.
 The trees following were visualized using an online tool, iTOL.It has almost 3000+ nodes. Below the trees, there is a table where some samples of our research were taken and be compared with the next nodes of the trees. 
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/phylophlan1_tree.png" align="left" height="400" width="300"  ></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/phylophan2.png" align="right" height="400" width="300"  ></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/phylophlan1_tree.png" align="center" height="500" width="600"  ></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/phylophan2.png" align="center" height="500" width="600"  ></a>
 <html>
 
 | prokka1_1           | prokka1_8                                  | prokka1_5                       | prokka2_9                     | prokka2_15                                    | prokka2_4                                  |
