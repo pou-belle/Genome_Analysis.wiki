@@ -134,7 +134,7 @@ The trees following were visualized using an online tool, iTOL.It has almost 300
 
 # Reads Counting 
 
-Last but not least, in order to find some results, we want to know the number of reads that map to different reads. To do that, we used Htseq, which is a Python package. 
+Last but not least, in order to find some results, we want to know the number of reads that map to different reads. To do that, we used Htseq, which is a Python package. The diagrams below were created using MultiQC. It is clear that most of our genes are not aligned, which means that the genes are not active.
 
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq_assignment1.png" align="left" height="300" width="300"  ></a>
 <a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/htseq%20multi.png" align="left" height="300" width="300"  ></a>
