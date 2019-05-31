@@ -51,8 +51,8 @@ There is multiple software for the metagenome assembly. In our research, we used
 It is important to check if our assembly is good. In order to achieve that, we used Metaquast. 
 Metaquast compares our assembly  to a reference genome.  
 
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/metquastfirsttt.png" align="right" height="400" width="400"></a>
-<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/alignmetaquast.png" align="left" height="400" width="400"></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/metquastfirsttt.png" align="center" height="400" width="400"></a>
+<a href="url"><img src="https://github.com/pou-belle/Genome_Analysis/blob/master/images/alignmetaquast.png" align="center" height="400" width="400"></a>
 
 In the diagrams above, the right diagram is the GC content is at 60% implying the existence of actinobacteria. The left diagram shows the best coverage value among all assembles. The diagram has this form because we do not have a lot of contigs.
 Here are some statistics of the first metaquast report: 
